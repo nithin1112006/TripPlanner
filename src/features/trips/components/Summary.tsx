@@ -19,7 +19,7 @@ export function Summary() {
           <span className="summary-label">Total Trips</span>
         </div>
         <div className="summary-card">
-          <span className="summary-value">${stats.totalBudget.toLocaleString()}</span>
+          <span className="summary-value">₹{stats.totalBudget.toLocaleString()}</span>
           <span className="summary-label">Total Budget</span>
         </div>
         <div className="summary-card">

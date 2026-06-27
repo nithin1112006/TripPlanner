@@ -43,7 +43,7 @@ export function TripDetails() {
           </div>
           <div>
             <dt>Budget</dt>
-            <dd>${trip.budget.toLocaleString()}</dd>
+            <dd>₹{trip.budget.toLocaleString()}</dd>
           </div>
           <div>
             <dt>Travel Type</dt>

@@ -50,7 +50,7 @@ export function TripForm() {
       </div>
 
       <div className="form-group">
-        <label htmlFor="budget">Budget ($)</label>
+        <label htmlFor="budget">Budget (₹)</label>
         <input id="budget" type="number" step="0.01" min="0" {...register('budget', { valueAsNumber: true })} />
         {errors.budget && <span className="form-error" role="alert">{errors.budget.message}</span>}
       </div>

@@ -24,7 +24,7 @@ export const TripCard = memo(function TripCard({ trip }: TripCardProps) {
       </div>
       <div className="trip-card-body">
         <p><strong>Dates:</strong> {trip.startDate} – {trip.endDate}</p>
-        <p><strong>Budget:</strong> ${trip.budget.toLocaleString()}</p>
+        <p><strong>Budget:</strong> ₹{trip.budget.toLocaleString()}</p>
         <p><strong>Type:</strong> {trip.travelType}</p>
       </div>
       <div className="trip-card-actions">
